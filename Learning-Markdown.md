@@ -3,6 +3,6 @@ This is a practice documentation for a calculator app
 
 ## Summary
 
-This documentation will outline the usage of the calculator app on  Realme phone. 
+This documentation will outline the usage of the calculator app on the Realme phone. 
 
-To know more, visit: (https://www.realme.com/in/)
+To know more, visit: https://www.realme.com/in/
